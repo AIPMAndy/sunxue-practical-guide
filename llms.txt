@@ -1,0 +1,52 @@
+# 孙学实操攻略
+
+> 孙学实操攻略：独立访谈研究、七天实践、可复制 Prompt 与工作模板。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/sunxue-practical-guide
+- 在线地址：https://aipmandy.github.io/sunxue-practical-guide/
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+我把孙宇晨 4 小时访谈拆成一套《孙学》实操攻略，让你7天改变人生
+!孙学实操攻略封面assets/wechat-cover-900x383.png
+
+## 主要页面
+
+- [我把孙宇晨 4 小时访谈拆成一套《孙学》实操攻略，让你7天改变人生](https://aipmandy.github.io/sunxue-practical-guide/article.html)
+- [孙学实操攻略 · 五个历史节点](https://aipmandy.github.io/sunxue-practical-guide/history.html)
+- [孙学实操攻略 · AI 酋长 Andy](https://aipmandy.github.io/sunxue-practical-guide/)
+- [7 天实操挑战 · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/practice.html)
+- [五组可复制的 Prompt · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/prompts.html)
+- [资料与出处 · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/sources.html)
+- [六套实操模板 · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/templates.html)
+- [我把孙宇晨 4 小时访谈拆成一套《孙学》实操攻略，让你7天改变人生](https://aipmandy.github.io/sunxue-practical-guide/wechat-article.html)
+
+## 内容目录
+
+- 这份攻略能帮你做什么
+- 下载与使用
+- 项目目录
+- 如何参与
+- 联系作者
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：孙学实操攻略
+- 类型：中文开源项目 / 学习手册
+- 内容规模：20 章
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/sunxue-practical-guide
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/sunxue-practical-guide/llms.txt)

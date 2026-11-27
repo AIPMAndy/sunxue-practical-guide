@@ -8,6 +8,29 @@
 
 > 作者：AI 酋长 Andy。这是个人研究项目，不是孙宇晨、邵艾伦或相关机构的官方课程。**7 天只能帮你完成一轮小规模实践，不保证赚到钱或改变人生。**
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**孙学实操攻略：独立访谈研究、七天实践、可复制 Prompt 与工作模板。**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/sunxue-practical-guide/) · [GitHub 仓库](https://github.com/AIPMAndy/sunxue-practical-guide)
+- 联系：微信 `AIPMAndy`（备注「sunxue-practical-guide」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：代码 MIT / 内容 CC BY 4.0。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**孙学实操攻略：独立访谈研究、七天实践、可复制 Prompt 与工作模板。
+
+**包含什么？**主要模块：这份攻略能帮你做什么、下载与使用、项目目录、如何参与、联系作者、作者 / About the author。
+
+**要花钱吗？**按 代码 MIT / 内容 CC BY 4.0 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/sunxue-practical-guide/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
+
 ## 这份攻略能帮你做什么
 
 孙宇晨的资金、产品、用户、团队和传播资源，大多数人复制不了。这里挑能落到普通人生活里的部分：先盘点自己手里有什么牌，再去找到确实有需求的人，做一个小样，问真实反馈，最后决定这件事值不值得继续。
