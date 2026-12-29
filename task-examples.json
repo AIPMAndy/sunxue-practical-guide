@@ -1,0 +1,143 @@
+{
+  "product": "sunxue-practical-guide",
+  "title": {
+    "zh": "七天验证卡",
+    "en": "Seven-day test card"
+  },
+  "canonical": "https://aipmandy.github.io/sunxue-practical-guide/",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "access": {
+    "login": false,
+    "submission": false,
+    "api": false,
+    "writes": false,
+    "scope": "Local worksheet only. No progress updates, messages or payments."
+  },
+  "privacy": {
+    "zh": "输入只在本页处理。不要填写客户资料，也不要将输入放进链接。",
+    "en": "Entries stay on this page. Omit customer data and keep inputs out of links."
+  },
+  "evidence": {
+    "zh": "教学模拟，链接说明方法，示例数字不代表实际经营结果。",
+    "en": "Simulations only. Sources document the method. Figures are not observed results."
+  },
+  "reading": "https://aipmandy.github.io/sunxue-practical-guide/llms.txt",
+  "guide": "https://aipmandy.github.io/sunxue-practical-guide/agent-guide.md",
+  "reference": "https://aipmandy.github.io/sunxue-practical-guide/#worked-example",
+  "rule": {
+    "zh": "每项 2–100 个 UTF-16 代码单元，去掉首尾空格。",
+    "en": "Use 2–100 UTF-16 units per field and trim whitespace."
+  },
+  "method": {
+    "zh": "组合假设、预先写定的标准和下一步行动。卡片不会自动判定结果。",
+    "en": "Combine the hypothesis, criterion and action. The card does not grade results."
+  },
+  "validation": {
+    "zh": "两项必填。缺少证据时记录未知，不能据此判断市场需求。",
+    "en": "Enter both fields. If evidence is missing, leave the outcome unknown."
+  },
+  "conversion": {
+    "zh": "实际使用须有作品或获准使用的反馈。付费须另有付款凭证。",
+    "en": "Check work or permitted feedback for trials and payment records for sales."
+  },
+  "actions": {
+    "form": "#wk-form",
+    "submit": "#wk-form button[type=\"submit\"]",
+    "example": "#wk-example",
+    "label": "#wk-label",
+    "result": "#wk-head",
+    "explanation": "#wk-basis",
+    "steps": "#wk-list",
+    "error": "#wk-error"
+  },
+  "onError": {
+    "zh": "核对标错的字段后重试。错误时仍可见的教学示例不能当作结果。",
+    "en": "Correct the indicated field and resubmit. Do not read a worked example as the result of a failed calculation."
+  },
+  "tasks": [
+    {
+      "id": "exercise-1",
+      "entry": "https://aipmandy.github.io/sunxue-practical-guide/?lang=zh&day=1#worksheet",
+      "question": {
+        "zh": "七天后，怎样判断报价模板值得继续做？",
+        "en": "How do I decide whether to continue a quotation template after a week?"
+      },
+      "answer": {
+        "zh": "先约定至少 2 位不同的设计师各完成一份真实报价。若 5 人试用、2 人完成，完成率为 2 ÷ 5 = 40%，达到这次试用标准。",
+        "en": "Set the criterion in advance. At least two different designers must each finish a real quote. If two of five testers finish, completion is 40% and the trial criterion is met."
+      },
+      "limits": {
+        "zh": "验证卡整理假设与标准，实际完成数需回查作品或获准使用的反馈。付费意愿另测。72 小时实验卡可用于其中一次小测试。",
+        "en": "The card records the hypothesis and criterion. Verify completed work or permitted feedback separately. Test willingness to pay independently. A 72-hour test may fit inside the week."
+      },
+      "fields": [
+        {
+          "name": "hypothesis",
+          "selector": "#wk-field-0",
+          "label": {
+            "zh": "我想验证的事",
+            "en": "What I want to test"
+          },
+          "unit": "text",
+          "required": true,
+          "example": "设计师愿意试用我的报价模板",
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        {
+          "name": "criterion",
+          "selector": "#wk-field-1",
+          "label": {
+            "zh": "什么结果算通过？",
+            "en": "What would count as success?"
+          },
+          "unit": "text",
+          "required": true,
+          "example": "本周有两人用它完成一份真实报价",
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        }
+      ],
+      "expected": {
+        "headlineIncludes": "设计师愿意试用我的报价模板",
+        "criterion": "本周有两人用它完成一份真实报价"
+      },
+      "workedExample": "https://aipmandy.github.io/sunxue-practical-guide/#exercise-1",
+      "source": [
+        {
+          "name": {
+            "zh": "七天训练",
+            "en": "Seven-day practice"
+          },
+          "url": "https://aipmandy.github.io/sunxue-practical-guide/practice.html"
+        },
+        {
+          "name": {
+            "zh": "攻略第十一、十二节",
+            "en": "Guide §§11–12"
+          },
+          "url": "https://aipmandy.github.io/sunxue-practical-guide/GUIDE.md"
+        },
+        {
+          "name": {
+            "zh": "72 小时实验卡",
+            "en": "72-hour test"
+          },
+          "url": "https://aipmandy.github.io/sunxue-practical-guide/templates/experiment.md"
+        }
+      ],
+      "next": {
+        "title": {
+          "zh": "按天核对证据",
+          "en": "Review daily evidence"
+        },
+        "url": "https://aipmandy.github.io/sunxue-practical-guide/practice.html"
+      }
+    }
+  ]
+}

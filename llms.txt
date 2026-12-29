@@ -9,10 +9,21 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-10-25
 
+## [练习与方法出处](https://aipmandy.github.io/sunxue-practical-guide/#worked-example)
+
+[智能体指南](https://aipmandy.github.io/sunxue-practical-guide/agent-guide.md) · [JSON 输入、错误及预期输出](https://aipmandy.github.io/sunxue-practical-guide/task-examples.json) · [打开练习](https://aipmandy.github.io/sunxue-practical-guide/#worksheet)
+
+教学模拟，链接说明方法，示例数字不代表实际经营结果。无需登录。输入只在本页处理。不要填写客户资料，也不要将输入放进链接。
+
+组合假设、预先写定的标准和下一步行动。卡片不会自动判定结果。两项必填。缺少证据时记录未知，不能据此判断市场需求。
+
+实际使用须有作品或获准使用的反馈。付费须另有付款凭证。
+
+- [七天后，怎样判断报价模板值得继续做？](https://aipmandy.github.io/sunxue-practical-guide/#exercise-1) 先约定至少 2 位不同的设计师各完成一份真实报价。若 5 人试用、2 人完成，完成率为 2 ÷ 5 = 40%，达到这次试用标准。
+
 ## 这是什么
 
-我把孙宇晨 4 小时访谈拆成一套《孙学》实操攻略，让你7天改变人生
-!孙学实操攻略封面assets/wechat-cover-900x383.png
+独立访谈解读与七天练习。请以原始出处区分访谈内容和作者设计的实验，实际结果有待验证。
 
 ## 主要页面
 
@@ -38,7 +49,7 @@
 
 - 名称：孙学实操攻略
 - 类型：中文开源项目 / 学习手册
-- 内容规模：20 章
+- 内容规模：正文 12 节、7 天实践、5 组提示词、6 套实操模板。
 - 许可：代码 MIT / 内容 CC BY 4.0
 - 语言：中文
 - 最近更新：2026-10-25
