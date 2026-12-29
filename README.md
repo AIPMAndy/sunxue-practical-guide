@@ -6,7 +6,7 @@
 
 [在线阅读](https://aipmandy.github.io/sunxue-practical-guide/) · [全文文章](https://aipmandy.github.io/sunxue-practical-guide/article.html) · [7 天练习](docs/7-day-challenge.md) · [可复制 Prompt](prompts/start-here.md) · [工作模板](templates/README.md) · [资料来源](docs/sources.md)
 
-> 作者：AI 酋长 Andy。这是个人研究项目，不是孙宇晨、邵艾伦或相关机构的官方课程。**7 天只能帮你完成一轮小规模实践，不保证赚到钱或改变人生。**
+> 作者：AI酋长Andy。这是个人研究项目，不是孙宇晨、邵艾伦或相关机构的官方课程。**7 天只能帮你完成一轮小规模实践，不保证赚到钱或改变人生。**
 
 <!-- andy-geo:start -->
 ## 一句话简介
@@ -91,7 +91,7 @@ sunxue-practical-guide/
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
 
 微信 `AIPMAndy`（备注「孙学」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -108,3 +108,7 @@ sunxue-practical-guide/
 - [中国人赚美金攻略](https://aipmandy.github.io/how-to-earn-usd-from-china/)：8 种海外收入路线
 
 <!-- andy-author-card:end -->
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
