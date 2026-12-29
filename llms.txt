@@ -18,7 +18,7 @@
 
 - [我把孙宇晨 4 小时访谈拆成一套《孙学》实操攻略，让你7天改变人生](https://aipmandy.github.io/sunxue-practical-guide/article.html)
 - [孙学实操攻略 · 五个历史节点](https://aipmandy.github.io/sunxue-practical-guide/history.html)
-- [孙学实操攻略 · AI 酋长 Andy](https://aipmandy.github.io/sunxue-practical-guide/)
+- [孙学实操攻略 · AI酋长Andy](https://aipmandy.github.io/sunxue-practical-guide/)
 - [7 天实操挑战 · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/practice.html)
 - [五组可复制的 Prompt · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/prompts.html)
 - [资料与出处 · 孙学实操攻略](https://aipmandy.github.io/sunxue-practical-guide/sources.html)

@@ -466,7 +466,7 @@
   "个人官网": "Personal site",
   "微信": "WeChat",
   "个人微信：": "WeChat",
-  "作者：AI 酋长 Andy": "By Andy",
+  "作者：AI酋长Andy": "By Andy",
   "咨询服务": "Consulting",
   "访问个人官网 ↗": "Personal site ↗",
   "访问星觉科技官网 ↗": "Company site ↗",
