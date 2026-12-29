@@ -24,7 +24,13 @@ for page in ['index.html','article.html','wechat-article.html','history.html','p
   path=root/unquote(href.split('#',1)[0].split('?',1)[0])
   if not path.exists():errors.append(page+' → missing '+href)
  if re.search(r'text-align\s*:\s*(?:start|end)\b',body,re.I):errors.append('Nonstandard alignment '+page)
- if '<script' in body and page in ('article.html','wechat-article.html'):errors.append('unexpected script in article '+page)
+ # Allow only inert JSON-LD data in the document head.
+ checked=body
+ if '</head>' in body:
+  head,rest=body.split('</head>',1)
+  head=re.sub('<script type="application/ld[+]json">[^<]*</script>','',head)
+  checked=head+'</head>'+rest
+ if '<script' in checked.lower() and page in ('article.html','wechat-article.html'):errors.append('unexpected script in article '+page)
 assertname=(root/'README.md').read_text('utf-8')
 if not assertname.startswith('# 孙学实操攻略'):errors.append('README title mismatch')
 if not (root/'GUIDE.md').read_text('utf-8').startswith('# 我把孙宇晨'):errors.append('Guide headline mismatch')
